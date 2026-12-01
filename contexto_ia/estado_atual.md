@@ -44,3 +44,14 @@ Data da atualização: 09/11/2026.
 ## Estado de versionamento
 - O `.git` e o `origin` foram preservados a partir do ZIP recebido.
 - Nenhum commit ou push foi executado durante esta atualização.
+
+
+## Trabalho 2 — estrutura inicial para execução local (29/11/2026)
+
+- Cópia de trabalho do notebook original: `victor_silva_trabalho2.ipynb` na raiz. A fonte original em `arquivos_de_contexto/trabalho 2 previsao univariada multiplos passos.ipynb` foi mantida sem alteração.
+- O notebook está estruturado, mas **não foi executado**; não há métricas, previsões ou vencedores de Trabalho 2 registrados.
+- Escopo implementado no código: EDA e partições 70/20/10 herdadas do Trabalho 1; oito modelos univariados de um passo com grid search; previsão recursiva de quatro semanas do melhor modelo de um passo; sete arquiteturas de saída direta para quatro semanas; comparações e exportação para `resultados_execucao/trabalho2/`.
+- Grid: três configurações candidatas por arquitetura e 20 épocas por configuração. Seleção pela MAE de validação; teste reservado à avaliação final.
+- Horizonte: quatro observações semanais, escolha operacional. Não há alegação de sazonalidade anual.
+- Validações já realizadas: sintaxe de todas as células de código, imports exclusivamente na célula `central-imports`, notebook sem outputs/executions herdados e validação de estrutura nbformat. A validação dedicada `tools/validate_trabalho2.py` deve ser executada antes da entrega.
+- Dependências: não foi necessário adicionar biblioteca além das já declaradas em `requirements.txt`; `.venv` permanece fora do pacote.

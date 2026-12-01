@@ -56,3 +56,14 @@ Diagnósticos, curvas e sugestões são salvos em `resultados_execucao/diagnosti
 - Resultado multivariado: LSTM é a melhor entre as arquiteturas multivariadas, mas não supera a persistência; MAE 0,017032 na validação e 0,012216 no teste, contra 0,011082 e 0,005188 do benchmark.
 - Conclusão acadêmica é Markdown estático; não é gerada por função do notebook.
 - Limitações: uma seed por modelo; sem rolling-origin; dez diagnósticos atingiram 99/100 épocas; ambiente original registrou Python 3.14.4, mas não versão exata de TensorFlow/Keras ou dispositivo.
+
+
+## Trabalho 2 — previsão univariada e multistep (estrutura ainda não executada)
+
+- Mesma fonte e target: `data/raw/nfci-data-series-csv.csv`, `Credit` semanal.
+- Partições cronológicas 70/20/10; lookback fixo 52 semanas; scaler ajustado apenas nos 70% iniciais.
+- Um passo: oito arquiteturas (`mlp_1`, `mlp_2`, `cnn`, `lstm`, `stacked_lstm`, `bilstm`, `cnn_lstm`, `convlstm`), grid com três configurações por arquitetura e 20 épocas por configuração.
+- Múltiplos passos: horizonte operacional de quatro semanas; avaliação por blocos de targets completos e não sobrepostos dentro de cada partição. A abordagem recursiva aplica o melhor modelo de um passo e realimenta suas previsões. Os modelos diretos são MLP 1 camada, MLP 2 camadas, CNN 1D, LSTM, Stacked LSTM, BiLSTM e Encoder-Decoder LSTM.
+- Seleção em ambos os experimentos pela MAE agregada da validação. O teste não seleciona arquitetura nem hiperparâmetros. Para a comparação multistep, registrar MAE/RMSE/R² agregados e por passo.
+- Acurácia direcional é métrica complementar; não usar `accuracy` de classificação para a variável contínua `Credit`.
+- Três combinações candidatas e 20 épocas são um orçamento de busca limitado, não uma otimização exaustiva. Resultados, rankings e conclusões permanecem pendentes até a execução local.

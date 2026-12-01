@@ -1,0 +1,4 @@
+experimento,modelo_id,modelo,configuracao_selecionada,epocas,parametros,particao,MAE,MSE,RMSE,R2,Acuracia_direcional
+univariado_1_passo,mlp_2,MLP — 2 camadas ocultas,"{""dropout"": 0.1, ""filters"": 32, ""kernel_size"": 5, ""learning_rate"": 0.001, ""units"": 64, ""units_2"": 32}",20,5505,train,0.06163617307888874,0.008569573708287837,0.09257199202938131,0.9938286486195262,0.5007549068948163
+univariado_1_passo,mlp_2,MLP — 2 camadas ocultas,"{""dropout"": 0.1, ""filters"": 32, ""kernel_size"": 5, ""learning_rate"": 0.001, ""units"": 64, ""units_2"": 32}",20,5505,val,0.03466727472590827,0.0022602741187859373,0.047542340274600886,0.935567276177844,0.43127147766323026
+univariado_1_passo,mlp_2,MLP — 2 camadas ocultas,"{""dropout"": 0.1, ""filters"": 32, ""kernel_size"": 5, ""learning_rate"": 0.001, ""units"": 64, ""units_2"": 32}",20,5505,test,0.027988346360292127,0.001339981794474261,0.03660576176606985,0.8915422157743651,0.5205479452054794

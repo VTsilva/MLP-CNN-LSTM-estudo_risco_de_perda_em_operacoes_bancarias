@@ -1,0 +1,4 @@
+modelo_id,modelo,configuracao,config_json,epocas,parametros,validacao_MAE,validacao_MSE,validacao_RMSE,validacao_R2,validacao_Acuracia_direcional
+cnn,CNN 1D,3,"{""dropout"": 0.2, ""filters"": 24, ""kernel_size"": 3, ""learning_rate"": 0.0005, ""units"": 48, ""units_2"": 24}",20,30145,0.027746120879394594,0.0017988187705456572,0.042412483663959805,0.9487217979070018,0.3178694158075601
+cnn,CNN 1D,2,"{""dropout"": 0.1, ""filters"": 32, ""kernel_size"": 5, ""learning_rate"": 0.001, ""units"": 64, ""units_2"": 32}",20,53569,0.029923506546701555,0.0016675667502603002,0.04083585128609786,0.9524633463784276,0.5
+cnn,CNN 1D,1,"{""dropout"": 0.0, ""filters"": 16, ""kernel_size"": 3, ""learning_rate"": 0.001, ""units"": 32, ""units_2"": 16}",20,13441,0.031165815645937657,0.0018864505515729865,0.043433288518980304,0.9462237140250299,0.3797250859106529

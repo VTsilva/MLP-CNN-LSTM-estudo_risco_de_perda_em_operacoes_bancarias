@@ -1,0 +1,4 @@
+modelo_id,modelo,configuracao,config_json,epocas,parametros,validacao_MAE,validacao_MSE,validacao_RMSE,validacao_R2,validacao_Acuracia_direcional
+mlp_1,MLP — 1 camada oculta,2,"{""dropout"": 0.1, ""filters"": 32, ""kernel_size"": 5, ""learning_rate"": 0.001, ""units"": 64, ""units_2"": 32}",20,3457,0.029715290765210827,0.002002629392611382,0.04475074739723776,0.9429118506026296,0.3539518900343643
+mlp_1,MLP — 1 camada oculta,3,"{""dropout"": 0.2, ""filters"": 24, ""kernel_size"": 3, ""learning_rate"": 0.0005, ""units"": 48, ""units_2"": 24}",20,2593,0.036483360196562974,0.002570511415059407,0.050700211193439884,0.9267234665425517,0.40034364261168387
+mlp_1,MLP — 1 camada oculta,1,"{""dropout"": 0.0, ""filters"": 16, ""kernel_size"": 3, ""learning_rate"": 0.001, ""units"": 32, ""units_2"": 16}",20,1729,0.03760927631092799,0.002990762319524332,0.05468786263444871,0.914743543294152,0.42439862542955326

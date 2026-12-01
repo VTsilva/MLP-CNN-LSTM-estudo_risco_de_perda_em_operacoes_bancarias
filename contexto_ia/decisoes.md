@@ -57,3 +57,12 @@
 | D-041 | Resultado univariado | BiLSTM selecionada por menor MAE de validação (0,005171); MAE teste 0,002368 | Confirmado | Redução de MAE vs. persistência: 53,34% na validação e 54,36% no teste |
 | D-042 | Resultado multivariado | LSTM foi a melhor arquitetura multivariada pela validação, mas não superou persistência | Confirmado | MAE 0,017032 na validação e 0,012216 no teste; persistência 0,011082 e 0,005188 |
 | D-043 | Conclusão acadêmica | Discussão e conclusão mantidas como Markdown estático no notebook | Confirmado | Sincronizadas com `resultados_execucao/discussao_conclusao.md`; conclusão automática em código removida |
+
+
+| D-044 | Trabalho 2 — continuidade | Reutilizar o snapshot NFCI, target `Credit`, frequência semanal e dados Raw do Trabalho 1 | Implementado no notebook | O CSV original permanece imutável; o download/acquisition date não foi inferido |
+| D-045 | Horizonte múltiplo | Usar horizonte operacional de 4 semanas | Implementado no notebook | Não há evidência suficiente para afirmar sazonalidade anual; horizonte pode ser alterado em estudo posterior com validação |
+| D-046 | Grid search Trabalho 2 | Três configurações predefinidas por arquitetura, 20 épocas por configuração | Implementado no notebook; não executado | Busca limitada e não exaustiva; todas as arquiteturas recebem orçamento uniforme |
+| D-047 | Seleção de modelos Trabalho 2 | Selecionar configuração/modelo pela MAE de validação; teste apenas para avaliação final | Implementado no notebook; não executado | A redação do roteiro menciona escolher pelo teste, mas o teste permanece intocado para evitar seleção enviesada |
+| D-048 | Avaliação multistep | Blocos-alvo de quatro semanas não sobrepostos dentro de cada partição | Implementado no notebook; não executado | Origens avançam em quatro semanas; as janelas podem usar histórico anterior já observado |
+| D-049 | Arquiteturas multistep | Recursivo do melhor modelo de um passo + MLP 1/2 camadas, CNN, LSTM, Stacked LSTM, BiLSTM e Encoder-Decoder LSTM | Implementado no notebook; não executado | A ConvLSTM2D fica no experimento de um passo do Trabalho 2; não é repetida no grid direto multistep |
+| D-050 | Resultados Trabalho 2 | Exportar grids, históricos, métricas, previsões e comparações em `resultados_execucao/trabalho2/` | Implementado no notebook; não executado | Nenhum resultado foi presumido antes da execução local |

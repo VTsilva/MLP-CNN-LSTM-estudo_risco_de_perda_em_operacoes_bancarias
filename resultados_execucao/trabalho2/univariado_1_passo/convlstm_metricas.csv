@@ -1,0 +1,4 @@
+experimento,modelo_id,modelo,configuracao_selecionada,epocas,parametros,particao,MAE,MSE,RMSE,R2,Acuracia_direcional
+univariado_1_passo,convlstm,ConvLSTM2D adaptada,"{""dropout"": 0.1, ""filters"": 32, ""kernel_size"": 5, ""learning_rate"": 0.001, ""units"": 64, ""units_2"": 32}",20,8609,train,0.03956324327529736,0.0033268399545664214,0.05767876519626977,0.9976041867372735,0.3779567186713639
+univariado_1_passo,convlstm,ConvLSTM2D adaptada,"{""dropout"": 0.1, ""filters"": 32, ""kernel_size"": 5, ""learning_rate"": 0.001, ""units"": 64, ""units_2"": 32}",20,8609,val,0.03171472463021983,0.002446309147133674,0.04946017738679952,0.9302640505632379,0.281786941580756
+univariado_1_passo,convlstm,ConvLSTM2D adaptada,"{""dropout"": 0.1, ""filters"": 32, ""kernel_size"": 5, ""learning_rate"": 0.001, ""units"": 64, ""units_2"": 32}",20,8609,test,0.014002902083762297,0.0003249335195322278,0.01802591244659276,0.9736999639141146,0.3458904109589041

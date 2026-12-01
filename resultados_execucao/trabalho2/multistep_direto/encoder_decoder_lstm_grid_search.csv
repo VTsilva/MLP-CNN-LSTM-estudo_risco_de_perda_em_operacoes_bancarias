@@ -1,0 +1,4 @@
+modelo_id,modelo,configuracao,config_json,epocas,parametros,validacao_MAE,validacao_MSE,validacao_RMSE,validacao_R2,validacao_Acuracia_direcional_origem
+encoder_decoder_lstm,Encoder-Decoder LSTM,1,"{""dropout"": 0.0, ""filters"": 16, ""kernel_size"": 3, ""learning_rate"": 0.001, ""units"": 32, ""units_2"": 16}",20,12705,0.042725889502644124,0.0047728537745245605,0.06908584351750047,0.864325977537733,0.46379310344827585
+encoder_decoder_lstm,Encoder-Decoder LSTM,2,"{""dropout"": 0.1, ""filters"": 32, ""kernel_size"": 5, ""learning_rate"": 0.001, ""units"": 64, ""units_2"": 32}",20,49985,0.04932833638219779,0.005739634391541208,0.07576037481125082,0.8368440932509539,0.47758620689655173
+encoder_decoder_lstm,Encoder-Decoder LSTM,3,"{""dropout"": 0.2, ""filters"": 24, ""kernel_size"": 3, ""learning_rate"": 0.0005, ""units"": 48, ""units_2"": 24}",20,28273,0.05057608379983432,0.0063561145725006,0.07972524426115357,0.8193199138249125,0.3724137931034483

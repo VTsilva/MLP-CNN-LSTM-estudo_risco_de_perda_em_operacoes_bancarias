@@ -1,0 +1,4 @@
+experimento,modelo_id,modelo,particao,origens,horizonte_passos,MAE,MSE,RMSE,R2,Acuracia_direcional_origem,modelo_1_passo_id
+univariado_4_passos,recursivo_melhor_1_passo,Benchmark — persistência — recursivo,train,496,4,0.05433467741935484,0.008974642137096773,0.09473458786048933,0.9935466752533715,0.013608870967741936,persistencia
+univariado_4_passos,recursivo_melhor_1_passo,Benchmark — persistência — recursivo,val,145,4,0.027139655172413797,0.0022605982758620692,0.047545749293307696,0.9357398161044597,0.020689655172413793,persistencia
+univariado_4_passos,recursivo_melhor_1_passo,Benchmark — persistência — recursivo,test,73,4,0.012472602739726028,0.0002959041095890411,0.0172018635498902,0.97604959694107,0.0273972602739726,persistencia

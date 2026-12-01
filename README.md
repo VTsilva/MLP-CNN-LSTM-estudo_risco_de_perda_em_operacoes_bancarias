@@ -46,6 +46,24 @@ Abra o notebook pela raiz do repositório e selecione o kernel `Python (NFCI Tim
 
 **Importante:** não use `accuracy` de classificação para `Credit`, que é contínuo. O notebook acompanha MSE (loss) e MAE; acurácia direcional aparece apenas como métrica complementar. Caso o professor tenha uma definição específica de acurácia para regressão, confira o material IAD-012.
 
+## Trabalho 2 — previsão univariada de múltiplos passos
+
+O segundo notebook foi estruturado em `victor_silva_trabalho2.ipynb`. O arquivo original recebido do professor permanece preservado em `arquivos_de_contexto/trabalho 2 previsao univariada multiplos passos.ipynb`.
+
+O Trabalho 2 reutiliza o CSV Raw, o target `Credit`, o lookback de 52 semanas e a divisão cronológica 70/20/10 do Trabalho 1. Contém dois experimentos: (1) oito arquiteturas para previsão univariada de um passo, com grid search; e (2) previsão de quatro semanas, comparando a aplicação recursiva do melhor modelo de um passo com sete arquiteturas de saída direta (MLP 1/2 camadas, CNN, LSTM, Stacked LSTM, BiLSTM e Encoder-Decoder LSTM).
+
+Cada arquitetura testa três combinações de hiperparâmetros (abaixo do limite de 15 opções por modelo), durante 20 épocas por configuração. A seleção é feita pela MAE de validação. O conjunto de teste é reservado para avaliação final; não é utilizado para selecionar configurações ou vencedores. O horizonte de quatro semanas é operacional e não representa sazonalidade anual comprovada.
+
+Para executar o Trabalho 2, siga o mesmo procedimento de criação/ativação da `.venv` e instalação de `requirements.txt` descrito acima. Abra `victor_silva_trabalho2.ipynb` na raiz do projeto, selecione o kernel `Python (NFCI Timeseries)` e execute as células de cima para baixo. Os imports ficam centralizados em uma única célula. Os resultados do novo experimento serão gravados em `resultados_execucao/trabalho2/`, sem sobrescrever os resultados do Trabalho 1. Salve uma cópia do notebook com outputs após a execução.
+
+Valide a estrutura do segundo notebook sem executar treinamentos com:
+
+```bash
+python tools/validate_trabalho2.py
+```
+
+A execução dos grids exige TensorFlow e realiza diversos ajustes por arquitetura; o tempo dependerá do hardware disponível.
+
 ## Convenções experimentais
 - 70% treino, 20% validação, 10% teste em ordem cronológica.
 - Um passo à frente; target sempre `Credit`.

@@ -1,0 +1,4 @@
+modelo_id,modelo,configuracao,config_json,epocas,parametros,validacao_MAE,validacao_MSE,validacao_RMSE,validacao_R2,validacao_Acuracia_direcional_origem
+stacked_lstm,Stacked LSTM,1,"{""dropout"": 0.0, ""filters"": 16, ""kernel_size"": 3, ""learning_rate"": 0.001, ""units"": 32, ""units_2"": 16}",20,7556,0.060743936821157266,0.008679057183831732,0.09316145760899049,0.7532875183405796,0.3724137931034483
+stacked_lstm,Stacked LSTM,2,"{""dropout"": 0.1, ""filters"": 32, ""kernel_size"": 5, ""learning_rate"": 0.001, ""units"": 64, ""units_2"": 32}",20,29444,0.06324558456817,0.009288640357333304,0.09637759261017731,0.7359593945217202,0.38620689655172413
+stacked_lstm,Stacked LSTM,3,"{""dropout"": 0.2, ""filters"": 24, ""kernel_size"": 3, ""learning_rate"": 0.0005, ""units"": 48, ""units_2"": 24}",20,16708,0.06489747043962597,0.010586527109244945,0.10289085046419309,0.699065426122305,0.31896551724137934

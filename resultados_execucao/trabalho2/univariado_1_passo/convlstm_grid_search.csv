@@ -1,0 +1,4 @@
+modelo_id,modelo,configuracao,config_json,epocas,parametros,validacao_MAE,validacao_MSE,validacao_RMSE,validacao_R2,validacao_Acuracia_direcional
+convlstm,ConvLSTM2D adaptada,2,"{""dropout"": 0.1, ""filters"": 32, ""kernel_size"": 5, ""learning_rate"": 0.001, ""units"": 64, ""units_2"": 32}",20,8609,0.03171472463021983,0.002446309147133674,0.04946017738679952,0.9302640505632379,0.281786941580756
+convlstm,ConvLSTM2D adaptada,1,"{""dropout"": 0.0, ""filters"": 16, ""kernel_size"": 3, ""learning_rate"": 0.001, ""units"": 32, ""units_2"": 16}",20,2257,0.03682348901309918,0.0028889823949341522,0.053749254831431406,0.9176449426055246,0.41924398625429554
+convlstm,ConvLSTM2D adaptada,3,"{""dropout"": 0.2, ""filters"": 24, ""kernel_size"": 3, ""learning_rate"": 0.0005, ""units"": 48, ""units_2"": 24}",20,4921,0.047389839108751705,0.005184727707446412,0.07200505334659792,0.8522010557522943,0.25601374570446733

@@ -1,0 +1,4 @@
+modelo_id,modelo,configuracao,config_json,epocas,parametros,validacao_MAE,validacao_MSE,validacao_RMSE,validacao_R2,validacao_Acuracia_direcional
+bilstm,LSTM bidirecional (BiLSTM),1,"{""dropout"": 0.0, ""filters"": 16, ""kernel_size"": 3, ""learning_rate"": 0.001, ""units"": 32, ""units_2"": 16}",20,8769,0.017371217215196882,0.0006987147621364215,0.026433213238961726,0.9800820197315797,0.5601374570446735
+bilstm,LSTM bidirecional (BiLSTM),2,"{""dropout"": 0.1, ""filters"": 32, ""kernel_size"": 5, ""learning_rate"": 0.001, ""units"": 64, ""units_2"": 32}",20,33921,0.026256695519799936,0.001628000528137534,0.040348488548364904,0.9535912447344427,0.3556701030927835
+bilstm,LSTM bidirecional (BiLSTM),3,"{""dropout"": 0.2, ""filters"": 24, ""kernel_size"": 3, ""learning_rate"": 0.0005, ""units"": 48, ""units_2"": 24}",20,19297,0.03815183632445755,0.0035689930388128634,0.05974104986366463,0.8982601531018968,0.2800687285223368

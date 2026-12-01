@@ -1,0 +1,4 @@
+experimento,modelo_id,modelo,configuracao_selecionada,epocas,parametros,particao,MAE,MSE,RMSE,R2,Acuracia_direcional
+univariado_1_passo,stacked_lstm,Stacked LSTM,"{""dropout"": 0.1, ""filters"": 32, ""kernel_size"": 5, ""learning_rate"": 0.001, ""units"": 64, ""units_2"": 32}",20,29345,train,0.03077560170989242,0.0018909235366619628,0.043484750622050976,0.9986382574004745,0.5052843482637142
+univariado_1_passo,stacked_lstm,Stacked LSTM,"{""dropout"": 0.1, ""filters"": 32, ""kernel_size"": 5, ""learning_rate"": 0.001, ""units"": 64, ""units_2"": 32}",20,29345,val,0.03108418933138303,0.0022215329045021217,0.04713314019352118,0.9366716563677233,0.39862542955326463
+univariado_1_passo,stacked_lstm,Stacked LSTM,"{""dropout"": 0.1, ""filters"": 32, ""kernel_size"": 5, ""learning_rate"": 0.001, ""units"": 64, ""units_2"": 32}",20,29345,test,0.017839171655884348,0.000496755695778572,0.022288016865090802,0.95979272085055,0.4520547945205479
